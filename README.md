@@ -1,4 +1,4 @@
-# Buddys
+# BUDDYs
 A decentralised robot swarm using IR and UWB.
 
 ## Positioning
