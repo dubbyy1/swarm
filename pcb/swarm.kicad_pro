@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|130952002|136845000|8c1a86d4-f8a6-413b-a99b-ddf4937fdb9a|a89f2886-c275-46cc-8fc6-6837c2895bed",
+          ""
+        ],
+        [
+          "courtyards_overlap|168772385|136845000|236c5515-f48e-4d10-a7d9-7a7d99dc5455|a89f2886-c275-46cc-8fc6-6837c2895bed",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
