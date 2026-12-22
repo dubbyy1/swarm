@@ -23182,10 +23182,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "f6a87e4e-30b5-4506-8a55-046346c158c7")
 		(property "Reference" "J1"
 			(at 28.448 234.95 0)
