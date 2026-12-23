@@ -21,6 +21,7 @@ Robots use a 3 wheel drivetrain for smooth omnidirectional movement and rotation
 The schematic and PCB are complete (hopefully). I'm currently writing the code for IR and ranging between two robots. I have an idea of how the communication is going to work (see [swarm-sim](https://github.com/dubbyy1/swarm-sim)), but it will likely change significantally once I have the real robots.
 
 This is an old mockup of what they'll look like, but the final design will be much better:
+
 <img src="media/3D_mockup.png" width="500">
 
 > keep up with this project (and more) at [dubbyy.com/now](https://dubbyy.com/now)! :>
