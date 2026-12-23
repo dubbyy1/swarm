@@ -78,11 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|130952002|136845000|8c1a86d4-f8a6-413b-a99b-ddf4937fdb9a|a89f2886-c275-46cc-8fc6-6837c2895bed",
+          "courtyards_overlap|118772385|136845000|236c5515-f48e-4d10-a7d9-7a7d99dc5455|a89f2886-c275-46cc-8fc6-6837c2895bed",
           ""
         ],
         [
-          "courtyards_overlap|168772385|136845000|236c5515-f48e-4d10-a7d9-7a7d99dc5455|a89f2886-c275-46cc-8fc6-6837c2895bed",
+          "courtyards_overlap|80952002|136845000|8c1a86d4-f8a6-413b-a99b-ddf4937fdb9a|a89f2886-c275-46cc-8fc6-6837c2895bed",
           ""
         ]
       ],
@@ -285,7 +285,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "no_connect_connected|1790700|381000|c6471f50-48c9-4ac3-a156-d6f6deb67bc3|451b9e5e-b8ec-4f78-b5d6-606ad6ceafd5|/2409c3ba-1c1a-48da-8f70-d5d48b7bd75c|/2409c3ba-1c1a-48da-8f70-d5d48b7bd75c|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -550,7 +555,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "pcb plot/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
