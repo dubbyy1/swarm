@@ -18,6 +18,10 @@ Robots use a 3 wheel drivetrain for smooth omnidirectional movement and rotation
 ## Software
 *Coming soon...*
 
+# Instructions 
+
+In the future, I'll have instructions on how to build and program a robot. In the meantime time if you're interested exploring the design, you can clone (`git clone https://github.com/dubbyy1/swarm`) or download this repo, and open `pcb/swarm.kicad_pro` in KiCad version 10.0 or higher!
+
 # Status
 
 The schematic and PCB are complete (hopefully). I'm currently writing the code for IR and ranging between two robots. I have an idea of how the communication is going to work (see [swarm-sim](https://github.com/dubbyy1/swarm-sim)), but it will likely change significantly once I have the real robots. The CAD model(s) will probably be finished in the next couple weeks while I'm waiting for the PCBs.
