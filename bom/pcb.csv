@@ -1,0 +1,21 @@
+Part,Description,Qty,Unit Price USD,Total Price,Link
+CL05B104KO5NNNC,100 nF ceramic capacitor,40,0.0021,0.084,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525
+CL05A226MQ5QUNC,22 µF ceramic capacitor,5,0.1299,0.6495,https://jlcpcb.com/partdetail/106441-CL05A226MQ5QUNC/C105226
+CL05A105KA5NQNC,1 µF ceramic capacitor,20,0.0037,0.074,https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923
+KM107M050F12RR0VH2FP0,100 µF electrolytic capacitor,2,0.045,0.09,https://jlcpcb.com/partdetail/3130-KM107M050F12RR0VH2FP0/C2749
+CL05A106MQ5NUNC,10 µF ceramic capacitor,24,0.0128,0.3072,https://jlcpcb.com/partdetail/16204-CL05A106MQ5NUNC/C15525
+USB-310-B-SU,"USB-C port (data only, used to upload code)",1,0.2075,0.2075,https://jlcpcb.com/partdetail/HOOYA-USB_310_BSU/C309347
+B6B-ZR-3.4(LF)(SN),"6-pin JST ZH connector (4 per robot, 3 for motors, 1 for LEDs)",4,0.1273,0.5092,https://jlcpcb.com/partdetail/JST-B6B_ZR_3_4_LF_SN/C495631
+SMNR4020-2.2UH,2.2 µH power inductor,5,0.0495,0.2475,https://jlcpcb.com/partdetail/146573-SMNR4020_22UH/C135262
+AO3400A,N-channel MOSFET,5,0.0728,0.364,https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3400A/C20917
+0402WGF1002TCE,10 kΩ resistor,32,0.0008,0.0256,https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744
+0402WGF5101TCE,5.1 kΩ resistor,20,0.0007,0.014,https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905
+0402WGF1000TCE,100 Ω resistor,36,0.001,0.036,https://jlcpcb.com/partdetail/25819-0402WGF1000TCE/C25076
+0402WGF1003TCE,100 kΩ resistor,20,0.0008,0.016,https://jlcpcb.com/partdetail/26484-0402WGF1003TCE/C25741
+KMR221NGLFS,"Buttons (2 per robot, one for reset one for flash)",2,0.5002,1.0004,https://jlcpcb.com/partdetail/CK-KMR221NGLFS/C269272
+ESP32-S3-WROOM-1-N8R8,ESP32-S3 Wi-Fi module,1,4.7443,4.7443,https://jlcpcb.com/partdetail/3198299-ESP32_S3_WROOM_1N8R8/C2913201
+CD74HC4067M,16-channel analog multiplexer,1,1.1842,1.1842,https://jlcpcb.com/partdetail/TexasInstruments-CD74HC4067M/C1545936
+TPS63001DRCR,3.3 V buck-boost converter,1,1.5126,1.5126,https://jlcpcb.com/partdetail/TexasInstruments-TPS63001DRCR/C28060
+DRV8837DSGR,Motor drivers,5,0.1937,0.9685,https://jlcpcb.com/partdetail/TexasInstruments-DRV8837DSGR/C39159
+USBLC6-2SC6,USB ESD protection,5,0.0417,0.2085,https://jlcpcb.com/partdetail/TECHPUBLIC-USBLC62SC6/C2827654
+DWM3000,UWB ranging module,1,24.8661,24.8661,https://jlcpcb.com/partdetail/Qorvo-DWM3000/C3028890
